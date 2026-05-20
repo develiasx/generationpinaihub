@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Free ChatGPT Prompts for Teachers | Educator AI Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 15px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .benefits {
+            margin-bottom: 40px;
+        }
+
+        .benefit-item {
+            display: flex;
+            margin-bottom: 20px;
+            align-items: flex-start;
+        }
+
+        .benefit-icon {
+            width: 40px;
+            height: 40px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+            font-size: 1.2em;
+        }
+
+        .benefit-text h3 {
+            margin-bottom: 5px;
+            font-size: 1em;
+            color: #333;
+        }
+
+        .benefit-text p {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        .cta-section {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+
+        .cta-section h2 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .cta-section p {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 0.95em;
+        }
+
+        input[type="email"],
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        input[type="email"]:focus,
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .cta-button {
+            width: 100%;
+            padding: 14px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.05em;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .cta-button:active {
+            transform: translateY(0);
+        }
+
+        .privacy-text {
+            font-size: 0.8em;
+            color: #999;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .social-proof {
+            background: #fff9e6;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            border: 2px dashed #ffd700;
+        }
+
+        .social-proof p {
+            font-size: 0.95em;
+            color: #333;
+            margin: 5px 0;
+        }
+
+        .social-proof strong {
+            color: #667eea;
+            font-weight: 700;
+        }
+
+        .testimonial {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #764ba2;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .testimonial-author {
+            font-size: 0.9em;
+            color: #999;
+            font-weight: 600;
+        }
+
+        .faq {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+        }
+
+        .faq h3 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .faq-item {
+            margin-bottom: 15px;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+
+        .faq-answer {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        .highlight {
+            background: #fff9e6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 25px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .benefit-item {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="badge">✨ Exclusive Free Resource</div>
+            <h1>5 Free ChatGPT Prompts for Teachers</h1>
+            <p>That Save 10+ Hours Every Week</p>
+        </div>
+
+        <div class="content">
+            <!-- Social Proof -->
+            <div class="social-proof">
+                <p>📊 <strong>Used by 3,000+ Teachers Worldwide</strong></p>
+                <p>⭐ "I saved 8 hours this week alone!" - Maria T., Spain</p>
+            </div>
+
+            <!-- Benefits -->
+            <div class="benefits">
+                <h2 style="margin-bottom: 25px; font-size: 1.3em; color: #333;">What You'll Get:</h2>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">1</div>
+                    <div class="benefit-text">
+                        <h3>5 Copy-Paste Prompts</h3>
+                        <p>Use them straight in ChatGPT. No modifications needed. They work first time.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">2</div>
+                    <div class="benefit-text">
+                        <h3>10+ Hours Saved Per Week</h3>
+                        <p>Grading, lesson planning, feedback—everything automated.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">3</div>
+                    <div class="benefit-text">
+                        <h3>Real Examples Included</h3>
+                        <p>See exactly how to use each prompt with real-world examples.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">4</div>
+                    <div class="benefit-text">
+                        <h3>Instant Access</h3>
+                        <p>Download the PDF in 2 minutes. Start using it today.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">5</div>
+                    <div class="benefit-text">
+                        <h3>100% Free</h3>
+                        <p>No credit card needed. No strings attached.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial -->
+            <div class="testimonial">
+                <p>"I couldn't believe how much time I'd save. My weekends are finally free again!"</p>
+                <div class="testimonial-author">— John M., USA</div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="cta-section">
+                <h2>Get Your 5 Free Prompts Now</h2>
+                <p>Your secret to saving 10+ hours every week. Delivered instantly to your inbox.</p>
+
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="nome">Your Name</label>
+                        <input type="text" id="nome" name="nome" placeholder="e.g., Sarah Johnson" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@gmail.com" required>
+                    </div>
+
+                    <button type="submit" class="cta-button">📥 Get My 5 Free Prompts</button>
+
+                    <p class="privacy-text">
+                        ✓ Your email is safe. No spam. Only relevant content for educators using AI.
+                    </p>
+                </form>
+            </div>
+
+            <!-- FAQ -->
+            <div class="faq">
+                <h3>Frequently Asked Questions</h3>
+
+                <div class="faq-item">
+                    <div class="faq-question">❓ When will I receive the prompts?</div>
+                    <div class="faq-answer">Your email will arrive within 5 minutes. Check your inbox (and spam folder,
+                        just to be sure).</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">❓ Do I need to know how to use ChatGPT?</div>
+                    <div class="faq-answer">Not at all! The prompts are copy-paste ready. Just paste and let the magic
+                        happen. I've included step-by-step examples.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">❓ Will it work for my subject?</div>
+                    <div class="faq-answer">Yes! The prompts work for any subject—math, English, history, science,
+                        languages—any grade level.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">❓ Will I get spam?</div>
+                    <div class="faq-answer">Zero spam. You'll receive 1-2 emails per week with tips on using AI for
+                        teaching. Unsubscribe anytime.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">❓ Is this really free?</div>
+                    <div class="faq-answer">100% free. No credit card, no hidden costs, no tricks. These 5 prompts are a
+                        gift.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+    function handleSubmit(event) {
+        event.preventDefault();
+        const nome = document.getElementById('nome').value;
+        const email = document.getElementById('email').value;
+        // Store data locally
+        localStorage.setItem('lead_nome', nome);
+        localStorage.setItem('lead_email', email);
+        // Show success message
+        alert(`Thank you, ${nome}! Check your inbox for your free prompts!`);
+        // Redirect to Gumroad
+        window.open('https://educatoraihub.gumroad.com/l/free5prompt', '_blank');
+        // Reset the form
+        event.target.reset();
+    }
+</script>
+</body>
+
+</html>
